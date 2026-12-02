@@ -43,7 +43,7 @@ Warnings kept visible on every Family Law page: syllabus applicability NOT VERIF
 ## Checks run
 
 - **Answer text unchanged:** all 109 answers on the two Q&A pages were compared with `S1-FAMILY.json` as text (letters, digits, list numbering and every †): 0 differences. The 64 Unit II answers in the JSON were also compared with the approved `S1-FAMILY-U2-Complete-Answers.md` (v1.2): every section is identical. The roadmap page text matches the roadmap file exactly.
-- **Links:** 707 internal links across the merged site checked. All new and changed pages resolve. 20 pre-existing broken in-page anchors in `06_English/` (`#coverage`, `#notes`, etc.) were already there and were not touched.
+- **Links:** 709 internal links across the merged site checked. All new and changed pages resolve. 20 pre-existing broken in-page anchors in `06_English/` (`#coverage`, `#notes`, etc.) were already there and were not touched.
 - **Browser:** pages open without script errors in Chromium at desktop and phone width (no horizontal scroll); mark and text filters work; dashboard search finds Unit II content (e.g. "saptapadi").
 
 ## Differences found (reported, not changed)
