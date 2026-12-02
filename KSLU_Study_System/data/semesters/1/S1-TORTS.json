@@ -1,0 +1,1294 @@
+{
+  "id": "S1-TORTS",
+  "semester": 1,
+  "name": "Law of Torts",
+  "paperCodes": [
+    {
+      "code": "4003",
+      "seenIn": "PAPER-4003-2022-APRMAY",
+      "status": "sighted"
+    }
+  ],
+  "applicableBatch": "2026-27",
+  "syllabusSource": {
+    "sourceId": "SRC-KVGLAW-2021",
+    "category": "KSLU-reproduction",
+    "verified": false
+  },
+  "examPatterns": [
+    {
+      "id": "PATTERN-A",
+      "confirmedFor2026_27": false
+    },
+    {
+      "id": "PATTERN-B",
+      "confirmedFor2026_27": false,
+      "q9": "unresolved"
+    }
+  ],
+  "units": [
+    {
+      "id": "S1-TORTS-U1",
+      "number": 1,
+      "title": "Foundations of the Law of Torts",
+      "syllabusText": "Evolution of law of torts; nature and scope; torts distinguished from contract and crime; ubi jus ibi remedium; mental elements (intention, motive, malice).",
+      "syllabusSource": {
+        "sourceId": "SRC-KVGLAW-2021",
+        "category": "KSLU-reproduction",
+        "verified": false
+      },
+      "status": "pilot-in-review",
+      "questionIds": [
+        "Q-S1-TORTS-U1-01",
+        "Q-S1-TORTS-U1-02",
+        "Q-S1-TORTS-U1-03",
+        "Q-S1-TORTS-U1-04",
+        "Q-S1-TORTS-U1-05"
+      ],
+      "notes": {
+        "id": "NOTES-S1-TORTS-U1",
+        "unitId": "S1-TORTS-U1",
+        "lastUpdated": "2026-12-01",
+        "legalReview": {
+          "status": "pending"
+        },
+        "sections": [
+          {
+            "heading": "Meaning of tort",
+            "md": "- Latin *tortum* = twisted. A **civil wrong**, not exclusively a breach of contract or trust, remedied by **unliquidated damages**.\n- **s.2(m), Limitation Act, 1963:** \"a civil wrong which is not exclusively a breach of contract or breach of trust\".\n- **Winfield:** breach of a duty primarily fixed by law, owed to persons generally, redressable by unliquidated damages.\n- **Salmond:** civil wrong; common-law action for unliquidated damages; not exclusively breach of contract, trust or equitable obligation.\n- **Fraser:** infringement of a right *in rem* of a private individual giving a right to compensation."
+          },
+          {
+            "heading": "Three essentials",
+            "md": "1. **Wrongful act or omission** (omission only where there is a legal duty to act; moral wrongs excluded).\n2. **Legal damage** = violation of a legal right (*injuria*), not loss.\n3. **Legal remedy**: damages (nominal, compensatory, exemplary), injunction, specific restitution."
+          },
+          {
+            "heading": "Theories of liability",
+            "md": "- **Winfield:** general principle; all unjustified harm is tortious unless excused.\n- **Salmond:** pigeon-holes; only named torts.\n- Modern law and Indian courts lean towards Winfield (new torts, constitutional torts)."
+          },
+          {
+            "heading": "Tort vs crime vs contract: the tests",
+            "md": "| Test | Tort | Crime | Contract |\n|---|---|---|---|\n| Duty from | Law | Penal statute (BNS, 2023) | Agreement |\n| Owed to | Persons generally | Society | Other party only |\n| Who sues | Victim | State | Other party |\n| Aim | Compensation | Punishment | Compensation (ss.73–74) |\n| Proof | Balance of probabilities | Beyond reasonable doubt | Balance of probabilities |\n\nOverlap: assault, defamation, public nuisance. Privity not needed in tort: *Donoghue v Stevenson* (1932)."
+          },
+          {
+            "heading": "Legal damage: the two maxims",
+            "md": "- **Injuria sine damno** (right violated, no loss) = actionable: *Ashby v White* (1703); *Marzetti v Williams* (1830); *Bhim Singh v State of J&K* (1985, ₹50,000); *Municipal Board of Agra v Asharfi Lal* (1921).\n- **Damnum sine injuria** (loss, no right violated) = not actionable: *Gloucester Grammar School* (1410); *Mogul Steamship* (1892); *Bradford Corporation v Pickles* (1895); *Chesmore v Richards* (1859); *Town Area Committee v Prabhu Dayal* (1975).\n- One line: \"Every injury imports damage, but every damage is not injury.\""
+          },
+          {
+            "heading": "Ubi jus ibi remedium",
+            "md": "- Where there is a right there is a remedy. Classic statement: Holt C.J. in *Ashby v White*.\n- History: writ system → action on the case (Statute of Westminster II, 1285) → Judicature Acts 1873–75.\n- India: constitutional compensation in *Rudal Shah* (1983), *Bhim Singh* (1985), *Nilabati Behera* (1993).\n- Limits: only legal rights; no remedy for damnum sine injuria; defences; limitation."
+          },
+          {
+            "heading": "Mental elements",
+            "md": "- **Intention:** needed only in intentional torts (assault, battery, false imprisonment, deceit); *Wilkinson v Downton* (1897). Mistake is no defence: *Consolidated Co v Curtis* (1892).\n- **Not needed:** negligence (*Donoghue*), strict liability (*Rylands v Fletcher*, 1868), absolute liability (*M.C. Mehta*, 1987), vicarious liability, MV Act s.164.\n- **Motive:** generally irrelevant: *Bradford v Pickles*; *Allen v Flood* (1898). Relevant in malicious prosecution, conspiracy, deceit, defamation (malice defeats privilege), nuisance (*Christie v Davey*, 1893).\n- **Malice in law** = intentional wrongful act without just cause (*Bromage v Prosser*, 1825). **Malice in fact** = ill-will."
+          }
+        ]
+      },
+      "mockTests": [
+        {
+          "id": "MOCK-S1-TORTS-U1-A",
+          "unitId": "S1-TORTS-U1",
+          "patternId": "PATTERN-A",
+          "title": "Unit I mock test: Pattern A style (10 + 6 marks)",
+          "maxMarks": 32,
+          "durationMinutes": 60,
+          "patternNote": "Pattern A (80 marks, 10 + 6 per unit, with OR choices) is seen in public copies of KSLU papers but is not confirmed for 2026-27.",
+          "instructions": "Answer Q1 (a) or its OR, and Q1 (b) or its OR; then Q2 (a) and (b) likewise.",
+          "items": [
+            {
+              "no": "1(a)",
+              "marks": 10,
+              "text": "Define tort and explain its essential elements with decided cases.",
+              "questionId": "Q-S1-TORTS-U1-01",
+              "category": "repeated-sighted"
+            },
+            {
+              "no": "1(a) OR",
+              "marks": 10,
+              "text": "Distinguish tort from crime and from breach of contract.",
+              "questionId": "Q-S1-TORTS-U1-02",
+              "category": "repeated-sighted"
+            },
+            {
+              "no": "1(b)",
+              "marks": 6,
+              "text": "Injuria sine damno.",
+              "questionId": "Q-S1-TORTS-U1-03",
+              "category": "externally-sighted"
+            },
+            {
+              "no": "1(b) OR",
+              "marks": 6,
+              "text": "Problem: A, a strong swimmer, sees a child drowning in a public pond and does nothing. The child drowns. Has A committed any tort? Give reasons.",
+              "questionId": null,
+              "category": "externally-sighted",
+              "note": "Paraphrase of the problem seen in the Apr/May 2022 paper (1(b) OR). Answer in IRAC form; no model answer yet."
+            },
+            {
+              "no": "2(a)",
+              "marks": 10,
+              "text": "Discuss the importance of mental elements in tortious liability. Is intention essential?",
+              "questionId": "Q-S1-TORTS-U1-05",
+              "category": "externally-sighted"
+            },
+            {
+              "no": "2(a) OR",
+              "marks": 10,
+              "text": "\"Where there is a right, there is a remedy.\" Explain with its development.",
+              "questionId": "Q-S1-TORTS-U1-04",
+              "category": "externally-sighted"
+            },
+            {
+              "no": "2(b)",
+              "marks": 6,
+              "text": "Malice in law and malice in fact.",
+              "questionId": "Q-S1-TORTS-U1-05",
+              "category": "practice"
+            },
+            {
+              "no": "2(b) OR",
+              "marks": 6,
+              "text": "Problem: X opens a tea stall next to Y's and sells tea at half price. Y's sales fall by 70%. Advise Y.",
+              "questionId": null,
+              "category": "practice"
+            }
+          ]
+        },
+        {
+          "id": "MOCK-S1-TORTS-U1-B",
+          "unitId": "S1-TORTS-U1",
+          "patternId": "PATTERN-B",
+          "title": "Unit I mock test: Pattern B style (16 marks)",
+          "maxMarks": 32,
+          "durationMinutes": 60,
+          "patternNote": "Pattern B (100 marks: any five of Q1-Q8 at 16 marks, plus a compulsory Q9 of 20 marks) is seen in one public paper copy. It is not confirmed for 2026-27. The format and content of Q9 are UNRESOLVED; no Q9 is set here.",
+          "instructions": "Answer any two questions.",
+          "items": [
+            {
+              "no": "1",
+              "marks": 16,
+              "text": "Define tort. Explain its essential elements and the nature and scope of the law of torts, with decided cases.",
+              "questionId": "Q-S1-TORTS-U1-01",
+              "category": "repeated-sighted"
+            },
+            {
+              "no": "2",
+              "marks": 16,
+              "text": "\"Every injury imports damage, but every damage is not injury.\" Discuss with leading cases.",
+              "questionId": "Q-S1-TORTS-U1-03",
+              "category": "externally-sighted"
+            },
+            {
+              "no": "3",
+              "marks": 16,
+              "text": "Explain the role of intention, motive and malice in the law of torts. Is intention essential to tortious liability?",
+              "questionId": "Q-S1-TORTS-U1-05",
+              "category": "externally-sighted"
+            }
+          ]
+        }
+      ],
+      "q9Practice": {
+        "id": "PRACTICE-Q9-S1-TORTS-U1",
+        "status": "unresolved-format",
+        "label": "PRACTICE ONLY. The real Pattern B Q9 has not been verified. This is not a prediction of its format.",
+        "items": [
+          {
+            "text": "Write short notes on any two: (a) Ubi jus ibi remedium; (b) Damnum sine injuria; (c) Malice in law.",
+            "category": "practice"
+          },
+          {
+            "text": "Problem: a returning officer wrongfully refuses P's vote; P's candidate wins anyway. Can P sue? Answer in IRAC form.",
+            "category": "practice"
+          }
+        ]
+      },
+      "checklist": [
+        "I can write the Winfield, Salmond and s.2(m) Limitation Act definitions from memory.",
+        "I can list and explain the three essentials of a tort, each with one case.",
+        "I can draw the tort vs crime and tort vs contract tables (at least six points each).",
+        "I can state the facts and rule of Ashby v White and the Gloucester Grammar School case.",
+        "I can give two Indian cases on injuria sine damno (Bhim Singh, Asharfi Lal).",
+        "I can explain ubi jus ibi remedium and its limits, with Rudal Shah and Nilabati Behera.",
+        "I can explain why motive is irrelevant (Bradford v Pickles, Allen v Flood) and name four exceptions.",
+        "I can distinguish malice in law from malice in fact (Bromage v Prosser).",
+        "I can answer the drowning-child problem in IRAC form.",
+        "I have written one 6-mark, one 10-mark and one 16-mark answer under timed conditions (about 12, 20 and 30 minutes)."
+      ],
+      "preservedSources": [
+        "03_Law_of_Torts/qa-unit-1.html",
+        "03_Law_of_Torts/unit-1-notes.html"
+      ]
+    },
+    {
+      "id": "S1-TORTS-U2",
+      "number": 2,
+      "status": "not-started-in-new-system",
+      "note": "Existing ZIP material remains the reference until this unit is built."
+    },
+    {
+      "id": "S1-TORTS-U3",
+      "number": 3,
+      "status": "not-started-in-new-system",
+      "note": "Existing ZIP material remains the reference until this unit is built."
+    },
+    {
+      "id": "S1-TORTS-U4",
+      "number": 4,
+      "status": "not-started-in-new-system",
+      "note": "Existing ZIP material remains the reference until this unit is built."
+    },
+    {
+      "id": "S1-TORTS-U5",
+      "number": 5,
+      "status": "not-started-in-new-system",
+      "note": "Existing ZIP material remains the reference until this unit is built."
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q-S1-TORTS-U1-01",
+      "unitId": "S1-TORTS-U1",
+      "wording": "Define tort and explain its essential elements.",
+      "variants": [
+        "What are the essential elements of tort?",
+        "Define tort and explain its essential elements with decided cases.",
+        "Explain the nature and scope of the law of torts."
+      ],
+      "category": "repeated-sighted",
+      "priority": "must-study",
+      "paperRefs": [
+        {
+          "paperId": "PAPER-4003-2021-OCTNOV",
+          "no": "1(a)",
+          "marks": 10
+        },
+        {
+          "paperId": "PAPER-4003-2022-APRMAY",
+          "no": "1(a) OR",
+          "marks": 10
+        }
+      ],
+      "sourceClaims": [
+        {
+          "file": "03_Law_of_Torts/qa-unit-1.html",
+          "ref": "MQ1",
+          "years": "2012, 2014, 2017, 2019, 2021, 2022, 2024, 2026"
+        }
+      ],
+      "marksOptions": [
+        16,
+        10,
+        6
+      ],
+      "answerIds": [
+        "A-S1-TORTS-U1-01-16",
+        "A-S1-TORTS-U1-01-10",
+        "A-S1-TORTS-U1-01-6"
+      ],
+      "type": "essay"
+    },
+    {
+      "id": "Q-S1-TORTS-U1-02",
+      "unitId": "S1-TORTS-U1",
+      "wording": "Define tort and distinguish it from crime and breach of contract.",
+      "variants": [
+        "Distinguish between tort and crime, and tort and contract.",
+        "Define tort and distinguish tort from crime.",
+        "Define tortious liability and distinguish it from contractual and criminal liability."
+      ],
+      "category": "repeated-sighted",
+      "priority": "must-study",
+      "paperRefs": [
+        {
+          "paperId": "PAPER-4003-2021-OCTNOV",
+          "no": "2(a)",
+          "marks": 10
+        },
+        {
+          "paperId": "PAPER-4003-2022-APRMAY",
+          "no": "1(a)",
+          "marks": 10
+        }
+      ],
+      "sourceClaims": [
+        {
+          "file": "03_Law_of_Torts/qa-unit-1.html",
+          "ref": "MQ2, MQ3",
+          "years": "2010–2016, 2021–2025, 2026"
+        }
+      ],
+      "marksOptions": [
+        16,
+        10,
+        6
+      ],
+      "answerIds": [
+        "A-S1-TORTS-U1-02-16",
+        "A-S1-TORTS-U1-02-10",
+        "A-S1-TORTS-U1-02-6"
+      ],
+      "type": "essay"
+    },
+    {
+      "id": "Q-S1-TORTS-U1-03",
+      "unitId": "S1-TORTS-U1",
+      "wording": "Explain injuria sine damno and damnum sine injuria with decided cases.",
+      "variants": [
+        "Injuria sine damnum (short note).",
+        "\"Every injury imports damage but every damage is not injury.\" Discuss.",
+        "Explain legal damage as an essential element of tort."
+      ],
+      "category": "externally-sighted",
+      "priority": "must-study",
+      "paperRefs": [
+        {
+          "paperId": "PAPER-4003-2021-OCTNOV",
+          "no": "2(b)",
+          "marks": 6
+        }
+      ],
+      "sourceClaims": [
+        {
+          "file": "03_Law_of_Torts/qa-unit-1.html",
+          "ref": "MQ5",
+          "years": "2011, 2012, 2017, 2018, 2019, 2021, 2023, 2026 (+ alternate wordings)"
+        }
+      ],
+      "marksOptions": [
+        16,
+        10,
+        6
+      ],
+      "answerIds": [
+        "A-S1-TORTS-U1-03-16",
+        "A-S1-TORTS-U1-03-10",
+        "A-S1-TORTS-U1-03-6"
+      ],
+      "type": "essay"
+    },
+    {
+      "id": "Q-S1-TORTS-U1-04",
+      "unitId": "S1-TORTS-U1",
+      "wording": "Explain the maxim ubi jus ibi remedium and trace its development.",
+      "variants": [
+        "Ubi jus ibi remedium (short note)."
+      ],
+      "category": "externally-sighted",
+      "priority": "must-study",
+      "paperRefs": [
+        {
+          "paperId": "PAPER-4003-2021-OCTNOV",
+          "no": "1(b)",
+          "marks": 6
+        }
+      ],
+      "sourceClaims": [
+        {
+          "file": "03_Law_of_Torts/qa-unit-1.html",
+          "ref": "MQ6",
+          "years": "2011, 2012, 2013, 2019, 2021, 2022, 2024"
+        }
+      ],
+      "marksOptions": [
+        16,
+        10,
+        6
+      ],
+      "answerIds": [
+        "A-S1-TORTS-U1-04-16",
+        "A-S1-TORTS-U1-04-10",
+        "A-S1-TORTS-U1-04-6"
+      ],
+      "type": "essay"
+    },
+    {
+      "id": "Q-S1-TORTS-U1-05",
+      "unitId": "S1-TORTS-U1",
+      "wording": "Discuss the importance of mental elements in tortious liability. Is intention essential in tort?",
+      "variants": [
+        "Is 'intention' essential in tort?",
+        "Distinguish intention, motive and malice.",
+        "Explain malice in law and malice in fact."
+      ],
+      "category": "externally-sighted",
+      "priority": "must-study",
+      "paperRefs": [
+        {
+          "paperId": "PAPER-4003-2022-APRMAY",
+          "no": "1(b)",
+          "marks": 6
+        }
+      ],
+      "sourceClaims": [
+        {
+          "file": "03_Law_of_Torts/qa-unit-1.html",
+          "ref": "MQ7, MQ8",
+          "years": "2011, 2013, 2018, 2023, 2024, 2026 (importance); 2012, 2013, 2025 (distinguish)"
+        }
+      ],
+      "marksOptions": [
+        16,
+        10,
+        6
+      ],
+      "answerIds": [
+        "A-S1-TORTS-U1-05-16",
+        "A-S1-TORTS-U1-05-10",
+        "A-S1-TORTS-U1-05-6"
+      ],
+      "type": "essay"
+    }
+  ],
+  "answers": [
+    {
+      "id": "A-S1-TORTS-U1-01-6",
+      "questionId": "Q-S1-TORTS-U1-01",
+      "marks": 6,
+      "sections": [
+        {
+          "heading": "Meaning",
+          "md": "The word *tort* comes from the Latin *tortum*, meaning \"twisted\" or \"crooked\". A tort is a **civil wrong, other than a breach of contract or trust, for which the remedy is an action for unliquidated damages**. In India, s.2(m) of the Limitation Act, 1963 defines tort as \"a civil wrong which is not exclusively a breach of contract or breach of trust\"."
+        },
+        {
+          "heading": "Definition",
+          "md": "**Salmond:** a civil wrong for which the remedy is a common-law action for unliquidated damages, and which is not exclusively the breach of a contract, trust or other merely equitable obligation."
+        },
+        {
+          "heading": "Essential elements",
+          "md": "1. **Wrongful act or omission** – the act must be one the law recognises as wrongful, not merely a moral wrong.\n2. **Legal damage** – violation of a legal right of the plaintiff (*injuria*); actual loss is not necessary.\n3. **Legal remedy** – the wrong must give rise to a claim for unliquidated damages or other civil remedy."
+        },
+        {
+          "heading": "Authority",
+          "md": "*Ashby v White* (1703): a voter wrongfully prevented from voting recovered damages although his candidate won, because his legal right was violated. By contrast, in the *Gloucester Grammar School case* (1410) loss from lawful competition gave no action, because no right was infringed."
+        },
+        {
+          "heading": "Illustration",
+          "md": "A parks his car across B's gate every day. The obstruction is a wrongful act, B's right of access is infringed, and B may sue for damages and an injunction."
+        },
+        {
+          "heading": "Conclusion",
+          "md": "Tortious liability arises when a wrongful act violates a legal right and the law gives a civil remedy for it."
+        }
+      ],
+      "caseRefs": [
+        "CASE-ASHBY-1703",
+        "CASE-GLOUCESTER-1410"
+      ],
+      "statuteRefs": [
+        "LIMITATION-1963-S2m"
+      ],
+      "origin": {
+        "type": "new",
+        "builtFrom": [
+          "03_Law_of_Torts/qa-unit-1.html",
+          "03_Law_of_Torts/unit-1-notes.html"
+        ],
+        "preservedOriginal": true
+      },
+      "legalReview": {
+        "status": "pending",
+        "reviewedOn": null,
+        "notes": "Cases and sections to be confirmed against primary sources."
+      },
+      "lastUpdated": "2026-12-01",
+      "wordCount": 256,
+      "targetWords": "200-300"
+    },
+    {
+      "id": "A-S1-TORTS-U1-01-10",
+      "questionId": "Q-S1-TORTS-U1-01",
+      "marks": 10,
+      "sections": [
+        {
+          "heading": "Introduction",
+          "md": "The law of torts protects private rights such as personal safety, reputation, property and liberty. The word *tort* is derived from the Latin *tortum* (twisted). In English the corresponding word is \"wrong\". A tort is a civil wrong for which the injured person may sue for **unliquidated damages**, that is, damages assessed by the court."
+        },
+        {
+          "heading": "Definitions",
+          "md": "- **Winfield:** \"Tortious liability arises from the breach of a duty primarily fixed by law; this duty is towards persons generally and its breach is redressable by an action for unliquidated damages.\"\n- **Salmond:** a civil wrong for which the remedy is a common-law action for unliquidated damages, and which is not exclusively the breach of a contract or trust.\n- **Statutory (India):** s.2(m), Limitation Act, 1963 – \"a civil wrong which is not exclusively a breach of contract or breach of trust\"."
+        },
+        {
+          "heading": "Essential elements",
+          "md": "**1. Wrongful act or omission.** There must be an act or omission that violates a duty imposed by law. An omission is actionable only where there is a legal duty to act; there is no general duty to rescue a stranger. A purely moral or social wrong is not a tort.\n\n**2. Legal damage (injuria).** The act must infringe a legal right of the plaintiff. The test is legal injury, not financial loss:\n- *Ashby v White* (1703): wrongful refusal of a vote was actionable without loss (**injuria sine damno**).\n- *Gloucester Grammar School case* (1410): loss caused by a rival school was not actionable because no legal right was infringed (**damnum sine injuria**).\n\n**3. Legal remedy.** The maxim *ubi jus ibi remedium* (where there is a right there is a remedy) applies. The main remedy is unliquidated damages, which may be **nominal** (where a right is infringed without loss), **compensatory** (to make good the actual loss) or **exemplary** (to mark the court's disapproval of outrageous conduct). An injunction and specific restitution of property are also available."
+        },
+        {
+          "heading": "Nature and scope",
+          "md": "Tort law in India is largely **uncodified and judge-made**, drawn from English common law and applied on principles of justice, equity and good conscience. Two views explain its scope. **Winfield** argued for a general principle that all unjustified harm is tortious, while **Salmond** saw only a fixed set of named torts (\"pigeon-holes\"). The modern law is closer to Winfield, since courts continue to recognise new wrongs. In India, the Supreme Court has granted compensation for violation of fundamental rights (*Rudal Shah v State of Bihar*, 1983), which shows the law's capacity to grow."
+        },
+        {
+          "heading": "Illustration",
+          "md": "A builder dumps debris on B's land. The dumping is a wrongful act (trespass), B's right to exclusive possession is infringed (legal damage), and B may sue for damages and an injunction (legal remedy)."
+        },
+        {
+          "heading": "Conclusion",
+          "md": "A tort is a civil wrong arising from breach of a duty fixed by law. Liability requires a wrongful act or omission, legal damage and a legal remedy, and the focus is on violation of a legal right rather than on loss."
+        }
+      ],
+      "caseRefs": [
+        "CASE-ASHBY-1703",
+        "CASE-GLOUCESTER-1410",
+        "CASE-RUDALSHAH-1983"
+      ],
+      "statuteRefs": [
+        "LIMITATION-1963-S2m"
+      ],
+      "origin": {
+        "type": "new",
+        "builtFrom": [
+          "03_Law_of_Torts/qa-unit-1.html",
+          "03_Law_of_Torts/unit-1-notes.html"
+        ],
+        "preservedOriginal": true
+      },
+      "legalReview": {
+        "status": "pending",
+        "reviewedOn": null,
+        "notes": "Cases and sections to be confirmed against primary sources."
+      },
+      "lastUpdated": "2026-12-01",
+      "wordCount": 499,
+      "targetWords": "450-600"
+    },
+    {
+      "id": "A-S1-TORTS-U1-01-16",
+      "questionId": "Q-S1-TORTS-U1-01",
+      "marks": 16,
+      "sections": [
+        {
+          "heading": "Introduction",
+          "md": "Every legal system must provide for people who are harmed by the wrongful conduct of others outside any contract. The **law of torts** performs that function. It protects interests such as bodily safety, liberty, reputation, property and economic interests, and it allows the injured person to obtain compensation from the wrongdoer. The word *tort* is derived from the Latin *tortum*, meaning \"twisted\" or \"crooked\", that is, conduct that departs from what is lawful."
+        },
+        {
+          "heading": "Definitions",
+          "md": "1. **Winfield:** \"Tortious liability arises from the breach of a duty primarily fixed by law; this duty is towards persons generally and its breach is redressable by an action for unliquidated damages.\"\n2. **Salmond:** \"a civil wrong for which the remedy is a common-law action for unliquidated damages, and which is not exclusively the breach of a contract or the breach of a trust or other merely equitable obligation.\"\n3. **Fraser:** \"an infringement of a right in rem of a private individual giving a right of compensation at the suit of the injured party.\"\n4. **Statutory definition:** s.2(m), Limitation Act, 1963 – \"tort means a civil wrong which is not exclusively a breach of contract or breach of trust\".\n\n**Analysis of the definitions:** (a) a tort is a *civil* wrong, so the injured person, not the State, sues; (b) the duty is *fixed by law*, not by agreement; (c) the duty is owed to *persons generally*; (d) the remedy is *unliquidated damages*. These features separate tort from contract, trust and crime."
+        },
+        {
+          "heading": "Essential elements",
+          "md": "**1. A wrongful act or omission**\n- The defendant must have done something the law forbids, or failed to do something the law requires.\n- Omissions are actionable only where a legal duty to act exists (for example, an occupier's duty to visitors or an employer's duty to provide safe working conditions). A stranger who does not save a drowning child commits no tort, however morally blameworthy.\n- The act must be legally wrongful; a merely moral or social wrong, such as failing to return a greeting, is not a tort.\n\n**2. Legal damage**\n- \"Damage\" here means **injury to a legal right**, not monetary loss. The maxim *injuria* (violation of a legal right) is what matters.\n- **Injuria sine damno is actionable:** *Ashby v White* (1703) – the returning officer wrongfully refused the plaintiff's vote; although his candidate won, Holt C.J. held the violation of his right actionable. In India, *Bhim Singh v State of J&K* (1985) – an MLA was illegally detained and prevented from attending the Assembly; the Supreme Court awarded exemplary compensation of ₹50,000.\n- **Damnum sine injuria is not actionable:** *Gloucester Grammar School case* (1410) – a rival school reduced the plaintiff's fees, but lawful competition violates no right. *Mogul Steamship Co v McGregor, Gow & Co* (1892) – loss caused by lawful trade competition was not actionable.\n\n**3. A legal remedy**\n- The wrong must be one that gives rise to a civil action. This reflects *ubi jus ibi remedium*.\n- Remedies: **damages** (nominal, compensatory, exemplary), **injunction** (temporary or permanent), and **specific restitution** of property. Self-help remedies such as re-entry on land and abatement of nuisance are also recognised."
+        },
+        {
+          "heading": "Nature and scope of the law of torts",
+          "md": "- **Uncodified and judge-made:** India has no general Torts Act. Courts apply English common-law principles so far as they suit Indian conditions, guided by justice, equity and good conscience.\n- **Two theories:** Winfield's \"**general liability**\" view holds that all unjustified harm is tortious unless a defence applies; Salmond's \"**pigeon-hole**\" view holds that there is a fixed set of named torts. Modern law is closer to Winfield, since new torts continue to be recognised.\n- **Growth in India:** the Supreme Court has developed absolute liability for hazardous industries (*M.C. Mehta v Union of India*, 1987) and compensation for violation of fundamental rights (*Rudal Shah v State of Bihar*, 1983). Statutes such as the Motor Vehicles Act, 1988 and the Consumer Protection Act, 2019 now provide special tort-like remedies."
+        },
+        {
+          "heading": "Illustration",
+          "md": "X, a contractor, digs a trench on a public road without barricades and Y falls in at night and is injured. X has omitted to do what the law requires (wrongful omission), Y's right to bodily safety is infringed (legal damage), and Y can sue X for unliquidated damages (legal remedy). Liability does not depend on whether X intended harm."
+        },
+        {
+          "heading": "Conclusion",
+          "md": "A tort is a civil wrong arising from breach of a duty fixed by law and owed to people generally, remedied mainly by unliquidated damages. Its three essentials are a wrongful act or omission, legal damage and a legal remedy. As *Ashby v White* and the *Gloucester Grammar School case* together show, the test is violation of a legal right, not the presence of loss. Being largely judge-made, the law of torts remains flexible and continues to expand to meet new forms of harm."
+        }
+      ],
+      "caseRefs": [
+        "CASE-ASHBY-1703",
+        "CASE-BHIMSINGH-1985",
+        "CASE-GLOUCESTER-1410",
+        "CASE-MOGUL-1892",
+        "CASE-MCMEHTA-1987",
+        "CASE-RUDALSHAH-1983"
+      ],
+      "statuteRefs": [
+        "LIMITATION-1963-S2m"
+      ],
+      "origin": {
+        "type": "new",
+        "builtFrom": [
+          "03_Law_of_Torts/qa-unit-1.html",
+          "03_Law_of_Torts/unit-1-notes.html"
+        ],
+        "preservedOriginal": true
+      },
+      "legalReview": {
+        "status": "pending",
+        "reviewedOn": null,
+        "notes": "Cases and sections to be confirmed against primary sources."
+      },
+      "lastUpdated": "2026-12-01",
+      "wordCount": 815,
+      "targetWords": "700-900"
+    },
+    {
+      "id": "A-S1-TORTS-U1-02-6",
+      "questionId": "Q-S1-TORTS-U1-02",
+      "marks": 6,
+      "sections": [
+        {
+          "heading": "Meaning",
+          "md": "A tort is a civil wrong, not exclusively a breach of contract or trust, remedied by unliquidated damages (s.2(m), Limitation Act, 1963). Tort, crime and breach of contract are all legal wrongs, but they differ in the source of the duty, the person who sues and the purpose of the remedy."
+        },
+        {
+          "heading": "Tort and crime",
+          "md": "A tort infringes the private right of an individual, whereas a crime is treated as a wrong against society as a whole.\n\n| Basis | Tort | Crime |\n|---|---|---|\n| Nature | Private wrong against an individual | Public wrong against society |\n| Proceedings | Injured person sues | State prosecutes |\n| Object | Compensation | Punishment |\n| Withdrawal | Can be compromised | Only compoundable offences can be compounded |\n| Proof | Balance of probabilities | Beyond reasonable doubt |"
+        },
+        {
+          "heading": "Tort and contract",
+          "md": "In contract the parties create the duty by agreement; in tort the law imposes it on everyone. Privity is therefore not needed in tort (*Donoghue v Stevenson*, 1932).\n\n| Basis | Tort | Contract |\n|---|---|---|\n| Source of duty | Fixed by law | Fixed by the parties' agreement |\n| Owed to | Persons generally | Only the other party |\n| Damages | Unliquidated | May be liquidated (s.74, Contract Act) |"
+        },
+        {
+          "heading": "Conclusion",
+          "md": "The categories overlap. Assault or defamation can be both a tort and a crime, and a negligent carrier may be liable in both tort and contract. The key test is the **source of the duty** and the **purpose of the remedy**."
+        }
+      ],
+      "caseRefs": [
+        "CASE-DONOGHUE-1932"
+      ],
+      "statuteRefs": [
+        "LIMITATION-1963-S2m",
+        "ICA-1872-S74"
+      ],
+      "origin": {
+        "type": "new",
+        "builtFrom": [
+          "03_Law_of_Torts/qa-unit-1.html",
+          "03_Law_of_Torts/unit-1-notes.html"
+        ],
+        "preservedOriginal": true
+      },
+      "legalReview": {
+        "status": "pending",
+        "reviewedOn": null,
+        "notes": "Cases and sections to be confirmed against primary sources."
+      },
+      "lastUpdated": "2026-12-01",
+      "wordCount": 222,
+      "targetWords": "200-300"
+    },
+    {
+      "id": "A-S1-TORTS-U1-02-10",
+      "questionId": "Q-S1-TORTS-U1-02",
+      "marks": 10,
+      "sections": [
+        {
+          "heading": "Introduction",
+          "md": "Tort, crime and breach of contract are three kinds of legal wrong. They differ in where the duty comes from, who enforces it and what remedy follows. A **tort** is a civil wrong arising from breach of a duty fixed by law and owed to persons generally, redressable by unliquidated damages (Winfield)."
+        },
+        {
+          "heading": "Tort distinguished from crime",
+          "md": "1. **Nature of wrong:** a tort infringes private rights; a crime is a wrong against society as a whole.\n2. **Parties:** in tort the injured person sues the wrongdoer; in crime the State prosecutes, and the case is titled *State v Accused*.\n3. **Object and remedy:** tort aims at compensation through damages; crime aims at punishment (imprisonment, fine).\n4. **Law applied:** tort law is largely uncodified; crimes are defined by statute (now the Bharatiya Nyaya Sanhita, 2023).\n5. **Standard of proof:** tort is decided on a balance of probabilities; crime must be proved beyond reasonable doubt.\n6. **Compromise:** a tort claim can be settled by the parties; only offences the law makes compoundable can be compounded.\n\n**Overlap:** one act can be both. Assault, defamation, public nuisance and negligent driving causing death give rise to civil and criminal liability at once. The victim may sue for damages while the State prosecutes, and a criminal court may also order the accused to pay compensation to the victim under the Bharatiya Nagarik Suraksha Sanhita, 2023 (formerly s.357 CrPC). The two proceedings remain independent of each other."
+        },
+        {
+          "heading": "Tort distinguished from breach of contract",
+          "md": "1. **Source of duty:** in tort the duty is fixed by law; in contract it is fixed by the parties themselves.\n2. **To whom owed:** a tortious duty is owed to persons generally (a right *in rem*); a contractual duty is owed only to the other party (a right *in personam*).\n3. **Privity:** not needed in tort. In *Donoghue v Stevenson* (1932), the consumer of a bottle of ginger beer containing a snail recovered from the manufacturer though she had no contract with it.\n4. **Damages:** tort damages are unliquidated; contract damages may be pre-agreed (s.74, Indian Contract Act, 1872).\n5. **Motive:** sometimes relevant in tort (for example malicious prosecution); generally irrelevant in contract.\n6. **Exemplary damages:** can be awarded in tort for outrageous conduct; generally not available for breach of contract, where damages only compensate for loss arising naturally from the breach (s.73)."
+        },
+        {
+          "heading": "Illustration",
+          "md": "A doctor negligently operates on a paying patient. The patient may sue in contract (breach of the agreement to treat with care) or in tort (negligence), and a grossly negligent death may also be prosecuted as a crime."
+        },
+        {
+          "heading": "Conclusion",
+          "md": "The differences rest on the **source of the duty** (law, agreement or penal statute) and the **purpose of the remedy** (compensation or punishment). The categories are not watertight, since one act can be a tort, a breach of contract and a crime together."
+        }
+      ],
+      "caseRefs": [
+        "CASE-DONOGHUE-1932"
+      ],
+      "statuteRefs": [
+        "ICA-1872-S73",
+        "ICA-1872-S74",
+        "BNS-2023",
+        "BNSS-2023"
+      ],
+      "origin": {
+        "type": "new",
+        "builtFrom": [
+          "03_Law_of_Torts/qa-unit-1.html",
+          "03_Law_of_Torts/unit-1-notes.html"
+        ],
+        "preservedOriginal": true
+      },
+      "legalReview": {
+        "status": "pending",
+        "reviewedOn": null,
+        "notes": "Cases and sections to be confirmed against primary sources."
+      },
+      "lastUpdated": "2026-12-01",
+      "wordCount": 477,
+      "targetWords": "450-600"
+    },
+    {
+      "id": "A-S1-TORTS-U1-02-16",
+      "questionId": "Q-S1-TORTS-U1-02",
+      "marks": 16,
+      "sections": [
+        {
+          "heading": "Introduction",
+          "md": "A legal wrong is a violation of a right recognised by law. The common law classifies wrongs as **civil** or **criminal**, and civil wrongs are further divided into **torts**, **breaches of contract** and **breaches of trust**. Understanding these divisions matters because each has its own forum, procedure, standard of proof and remedy."
+        },
+        {
+          "heading": "Definition of tort",
+          "md": "- **Winfield:** tortious liability arises from breach of a duty primarily fixed by law, owed to persons generally, and redressable by an action for unliquidated damages.\n- **Salmond:** a civil wrong for which the remedy is a common-law action for unliquidated damages, not exclusively a breach of contract, trust or equitable obligation.\n- **Limitation Act, 1963, s.2(m):** \"a civil wrong which is not exclusively a breach of contract or breach of trust\"."
+        },
+        {
+          "heading": "Part A: Tort and crime",
+          "md": "| Basis | Tort | Crime |\n|---|---|---|\n| Nature | Private wrong; infringes the rights of an individual | Public wrong; affects society and the State |\n| Who proceeds | The injured person, as plaintiff | The State, through the prosecution |\n| Object | Compensating the victim | Punishing and deterring the offender |\n| Remedy | Unliquidated damages, injunction | Death, imprisonment, fine, community service (BNS, 2023) |\n| Source of law | Largely judge-made, uncodified | Statutory: Bharatiya Nyaya Sanhita, 2023 and special laws |\n| Standard of proof | Balance of probabilities | Beyond reasonable doubt |\n| Compromise | Freely possible | Only for compoundable offences |\n| Death of party | Many actions survive for or against the estate | Prosecution ends with the accused's death |\n\n**Overlap.** The same act can be a tort and a crime: assault and battery, defamation, public nuisance, wrongful confinement and negligent driving causing death. The victim may sue for damages while the State prosecutes. Criminal courts can also order compensation to the victim under the Bharatiya Nagarik Suraksha Sanhita, 2023 (formerly s.357 CrPC), but the two proceedings remain distinct."
+        },
+        {
+          "heading": "Part B: Tort and breach of contract",
+          "md": "| Basis | Tort | Breach of contract |\n|---|---|---|\n| Source of duty | Imposed by law | Created by the parties' agreement |\n| Persons bound | Duty towards persons generally (right *in rem*) | Duty only to the contracting party (right *in personam*) |\n| Consent | Duty exists without consent | Duty exists only because of consent |\n| Privity | Not required | Required (subject to exceptions) |\n| Damages | Unliquidated, assessed by court; exemplary damages possible | Compensation under ss.73–74, Contract Act; may be liquidated; exemplary damages generally not given |\n| Motive | Relevant in some torts (malicious prosecution, conspiracy) | Generally irrelevant |\n\n**Key authority on privity.** In *Donoghue v Stevenson* (1932), Mrs Donoghue drank ginger beer bought by her friend, in which a decomposed snail was found. She had no contract with the manufacturer, but the House of Lords held that a manufacturer owes a duty of care to the ultimate consumer. Lord Atkin's \"neighbour principle\" shows that tortious duties exist independently of contract.\n\n**Concurrent liability.** One set of facts can give claims in both. A passenger injured by a negligent carrier, or a patient injured by a negligent doctor, may sue in contract or in tort and choose the more favourable route."
+        },
+        {
+          "heading": "Part C: Tort and breach of trust (for completeness)",
+          "md": "A breach of trust is a wrong by a trustee towards a beneficiary and was historically enforced in equity. Damages for it are usually ascertained by the loss to the trust property, whereas tort damages are unliquidated. This is why the definitions of tort expressly exclude breach of trust."
+        },
+        {
+          "heading": "Illustration",
+          "md": "A truck driver, driving rashly, hits a pedestrian and also damages goods he was carrying for a customer. The pedestrian can sue in tort for negligence; the customer can sue the transport company for breach of the contract of carriage; and the State can prosecute the driver for causing hurt by a rash act under the BNS, 2023. One act, three kinds of liability."
+        },
+        {
+          "heading": "Conclusion",
+          "md": "Tort differs from crime mainly in its **private nature and compensatory purpose**, and from breach of contract mainly in that its **duty is imposed by law and owed to people generally**. The distinctions are useful for deciding forum, procedure and remedy, but they are not watertight: the same conduct can be a tort, a crime and a breach of contract at once. The most reliable single test is the **source of the duty that was broken**."
+        }
+      ],
+      "caseRefs": [
+        "CASE-DONOGHUE-1932"
+      ],
+      "statuteRefs": [
+        "LIMITATION-1963-S2m",
+        "ICA-1872-S73",
+        "ICA-1872-S74",
+        "BNS-2023",
+        "BNSS-2023"
+      ],
+      "origin": {
+        "type": "new",
+        "builtFrom": [
+          "03_Law_of_Torts/qa-unit-1.html",
+          "03_Law_of_Torts/unit-1-notes.html"
+        ],
+        "preservedOriginal": true
+      },
+      "legalReview": {
+        "status": "pending",
+        "reviewedOn": null,
+        "notes": "Cases and sections to be confirmed against primary sources."
+      },
+      "lastUpdated": "2026-12-01",
+      "wordCount": 688,
+      "targetWords": "700-900"
+    },
+    {
+      "id": "A-S1-TORTS-U1-03-6",
+      "questionId": "Q-S1-TORTS-U1-03",
+      "marks": 6,
+      "sections": [
+        {
+          "heading": "Meaning",
+          "md": "*Injuria sine damno* means **violation of a legal right without actual loss**. It is actionable, because the law presumes damage once a legal right is infringed. *Damnum sine injuria* means **actual loss without violation of a legal right**, and it is not actionable."
+        },
+        {
+          "heading": "Injuria sine damno",
+          "md": "- **Ashby v White (1703):** the plaintiff, a qualified voter, was wrongfully not allowed to vote. His candidate won, so he lost nothing, yet he recovered damages because his right to vote was infringed.\n- **Bhim Singh v State of J&K (1985):** an MLA wrongfully detained and prevented from attending the Assembly was awarded ₹50,000 exemplary compensation."
+        },
+        {
+          "heading": "Damnum sine injuria",
+          "md": "- **Gloucester Grammar School case (1410):** a rival school caused the plaintiff to reduce its fees. Lawful competition infringes no right, so no action lay.\n- **Mogul Steamship Co v McGregor, Gow & Co (1892):** traders who cut freight rates to drive a rival out were not liable, since they used lawful means."
+        },
+        {
+          "heading": "Illustration",
+          "md": "A walks across B's open field without permission but causes no harm: B can sue for trespass and recover nominal damages (*injuria sine damno*). A opens a shop next to B's and B loses customers: B has no action (*damnum sine injuria*)."
+        },
+        {
+          "heading": "Conclusion",
+          "md": "The test in tort is **injury to a legal right, not loss**: \"every injury imports damage, but every damage is not injury\"."
+        }
+      ],
+      "caseRefs": [
+        "CASE-ASHBY-1703",
+        "CASE-BHIMSINGH-1985",
+        "CASE-GLOUCESTER-1410",
+        "CASE-MOGUL-1892"
+      ],
+      "statuteRefs": [],
+      "origin": {
+        "type": "new",
+        "builtFrom": [
+          "03_Law_of_Torts/qa-unit-1.html",
+          "03_Law_of_Torts/unit-1-notes.html"
+        ],
+        "preservedOriginal": true
+      },
+      "legalReview": {
+        "status": "pending",
+        "reviewedOn": null,
+        "notes": "Cases and sections to be confirmed against primary sources."
+      },
+      "lastUpdated": "2026-12-01",
+      "wordCount": 229,
+      "targetWords": "200-300"
+    },
+    {
+      "id": "A-S1-TORTS-U1-03-10",
+      "questionId": "Q-S1-TORTS-U1-03",
+      "marks": 10,
+      "sections": [
+        {
+          "heading": "Introduction",
+          "md": "Legal damage is an essential element of a tort. \"Damage\" in this sense means **injury to a legal right (injuria)**, not merely financial loss (*damnum*). Two Latin maxims explain the relationship between legal injury and actual loss."
+        },
+        {
+          "heading": "Injuria sine damno: injury without damage",
+          "md": "**Meaning:** a legal right is infringed but no actual loss results. The wrong is **actionable per se**; the plaintiff need not prove loss. Torts such as trespass, assault, battery, false imprisonment and libel are actionable per se.\n\n**Cases:**\n1. **Ashby v White (1703):** a returning officer wrongfully refused the plaintiff's vote. His candidate won anyway. Holt C.J. held that every injury imports damage and the plaintiff succeeded.\n2. **Marzetti v Williams (1830):** a bank wrongfully dishonoured a customer's cheque although he had funds. He suffered no loss but recovered nominal damages.\n3. **Bhim Singh v State of J&K (1985):** an MLA was illegally arrested and kept from an Assembly session. The Supreme Court awarded ₹50,000 as exemplary compensation for violation of personal liberty."
+        },
+        {
+          "heading": "Damnum sine injuria: damage without injury",
+          "md": "**Meaning:** actual loss is suffered, but no legal right is violated. It is **not actionable**, however great the loss.\n\n**Cases:**\n1. **Gloucester Grammar School case (1410):** a master set up a rival school nearby, and the plaintiffs had to cut fees. Competition is lawful, so there was no remedy.\n2. **Mogul Steamship Co v McGregor, Gow & Co (1892):** shipowners combined to cut rates and drove the plaintiff out of a trade. Using lawful means to advance trade is not a tort.\n3. **Bradford Corporation v Pickles (1895):** Pickles drained water on his own land to cut supply to the Corporation's reservoir. He exercised a lawful right, so even a bad motive did not make it a tort.\n4. **Chesmore v Richards (1859):** a mill-owner lost water because the defendant pumped percolating underground water on his own land. No right was infringed, so no action lay.\n\n**Rationale:** everyone may use his own property and pursue his trade lawfully. If every loss caused by lawful conduct were actionable, ordinary competition and the use of land would become impossible."
+        },
+        {
+          "heading": "Distinction",
+          "md": "| Injuria sine damno | Damnum sine injuria |\n|---|---|\n| Legal right violated, no loss | Loss suffered, no legal right violated |\n| Actionable | Not actionable |\n| *Ashby v White* | *Gloucester Grammar School* |"
+        },
+        {
+          "heading": "Conclusion",
+          "md": "The two maxims show that the law of torts protects **rights, not interests in avoiding loss**. Where a right is infringed, the action lies even without loss; where only loss occurs, there is no action."
+        }
+      ],
+      "caseRefs": [
+        "CASE-ASHBY-1703",
+        "CASE-MARZETTI-1830",
+        "CASE-BHIMSINGH-1985",
+        "CASE-GLOUCESTER-1410",
+        "CASE-MOGUL-1892",
+        "CASE-BRADFORD-1895",
+        "CASE-CHESMORE-1859"
+      ],
+      "statuteRefs": [],
+      "origin": {
+        "type": "new",
+        "builtFrom": [
+          "03_Law_of_Torts/qa-unit-1.html",
+          "03_Law_of_Torts/unit-1-notes.html"
+        ],
+        "preservedOriginal": true
+      },
+      "legalReview": {
+        "status": "pending",
+        "reviewedOn": null,
+        "notes": "Cases and sections to be confirmed against primary sources."
+      },
+      "lastUpdated": "2026-12-01",
+      "wordCount": 420,
+      "targetWords": "450-600"
+    },
+    {
+      "id": "A-S1-TORTS-U1-03-16",
+      "questionId": "Q-S1-TORTS-U1-03",
+      "marks": 16,
+      "sections": [
+        {
+          "heading": "Introduction",
+          "md": "\"Every injury imports damage, but every damage is not injury.\" This statement captures one of the most basic ideas in the law of torts. **Legal damage** is an essential element of tortious liability, and it means the infringement of a legal right, called *injuria*. Actual harm such as money loss, called *damnum*, is neither necessary nor sufficient by itself. Two maxims express this: *injuria sine damno* and *damnum sine injuria*."
+        },
+        {
+          "heading": "Meaning of the terms",
+          "md": "- **Injuria:** infringement of a right conferred by law on the plaintiff.\n- **Damnum:** substantial harm or loss in money, comfort, health or similar.\n- **Sine:** without."
+        },
+        {
+          "heading": "I. Injuria sine damno (legal injury without actual loss)",
+          "md": "**Principle.** Where a legal right is violated, the plaintiff can sue even if no actual loss has occurred. The law presumes damage from the violation itself. Such torts are **actionable per se**: trespass to land, trespass to the person (assault, battery, false imprisonment) and libel.\n\n**Leading cases**\n1. **Ashby v White (1703).** The plaintiff was a qualified voter. The returning officer, the defendant, maliciously refused to record his vote. The plaintiff's candidate won, so he lost nothing. Holt C.J., whose dissent was upheld by the House of Lords, held: \"If the plaintiff has a right, he must of necessity have a means to vindicate and maintain it… every injury imports a damage, though it does not cost the party one farthing.\" The action succeeded.\n2. **Marzetti v Williams (1830).** A banker wrongfully refused to honour a customer's cheque even though there were sufficient funds. The customer proved no actual loss but recovered damages, since his right was infringed.\n3. **Bhim Singh v State of Jammu & Kashmir (1985).** Bhim Singh, an MLA, was arrested and detained, and the arrest prevented him from attending the Assembly session. The Supreme Court held that his constitutional rights to personal liberty were violated and awarded ₹50,000 as exemplary compensation.\n4. **Municipal Board of Agra v Asharfi Lal (1921).** A person entitled to be on the electoral roll was wrongfully omitted from it. Wrongful deprivation of a statutory right was held actionable without proof of loss.\n\n**Rationale.** Rights would be meaningless if they could be violated with impunity whenever the victim could not show loss. Nominal or exemplary damages vindicate the right."
+        },
+        {
+          "heading": "II. Damnum sine injuria (actual loss without legal injury)",
+          "md": "**Principle.** Loss alone does not give a cause of action. If the defendant was exercising a lawful right in a lawful manner, the plaintiff has no remedy, however heavy the loss and even if the defendant meant to cause it.\n\n**Leading cases**\n1. **Gloucester Grammar School case (1410).** A schoolmaster set up a rival school next to the plaintiffs' school; they had to reduce fees from 40 pence to 12 pence a quarter. The court held that lawful competition gave no cause of action.\n2. **Mogul Steamship Co v McGregor, Gow & Co (1892).** A group of shipowners lowered freight rates to such an extent that the plaintiff was driven out of the China tea trade. The House of Lords held that they had used lawful means to protect and extend their trade, so no action lay.\n3. **Bradford Corporation v Pickles (1895).** Pickles sank shafts on his own land, cutting off underground water that would have flowed to the Corporation's reservoir. He did so to force the Corporation to buy his land. The House of Lords held that he was exercising a lawful right and a bad motive could not make it unlawful.\n4. **Chesmore v Richards (1859).** A mill-owner lost the use of a stream because the defendant, by pumping on his own land, abstracted underground water. Abstraction of percolating water was not actionable.\n5. **Town Area Committee v Prabhu Dayal (1975, Allahabad).** The plaintiff's illegal construction was demolished by the Committee. Since the building was unlawful, he had no right that was infringed, and his claim failed even though it was alleged that the Committee acted with malice."
+        },
+        {
+          "heading": "III. Comparison",
+          "md": "| Basis | Injuria sine damno | Damnum sine injuria |\n|---|---|---|\n| Meaning | Violation of a legal right without actual loss | Actual loss without violation of a legal right |\n| Actionability | Actionable | Not actionable |\n| Damages | Nominal or exemplary; compensatory if loss also proved | None |\n| Rationale | Rights must be vindicated | Lawful exercise of one's own rights cannot be a wrong |\n| Cases | *Ashby v White*; *Bhim Singh* | *Gloucester Grammar School*; *Mogul Steamship* |"
+        },
+        {
+          "heading": "IV. Relationship with ubi jus ibi remedium",
+          "md": "*Injuria sine damno* is a direct application of *ubi jus ibi remedium* (where there is a right, there is a remedy). *Damnum sine injuria* marks its limit: where there is no right, there is no remedy, even for real loss."
+        },
+        {
+          "heading": "Illustration",
+          "md": "(a) A enters B's open field without permission and leaves without causing any harm. B can sue for trespass and obtain nominal damages: *injuria sine damno*.\n(b) A opens a coaching centre next to B's and charges half the fees, and B loses most of her students. B has no action: *damnum sine injuria*."
+        },
+        {
+          "heading": "Conclusion",
+          "md": "The law of torts compensates for violation of **legal rights**, not for every harm. Where a right is infringed, an action lies even without loss (*Ashby v White*, *Bhim Singh*). Where only loss occurs through the lawful exercise of another's rights, no action lies (*Gloucester Grammar School*, *Mogul Steamship*, *Bradford v Pickles*). Hence it is rightly said that every injury imports damage, but every damage is not injury."
+        }
+      ],
+      "caseRefs": [
+        "CASE-ASHBY-1703",
+        "CASE-MARZETTI-1830",
+        "CASE-BHIMSINGH-1985",
+        "CASE-ASHARFILAL-1921",
+        "CASE-GLOUCESTER-1410",
+        "CASE-MOGUL-1892",
+        "CASE-BRADFORD-1895",
+        "CASE-CHESMORE-1859",
+        "CASE-PRABHUDAYAL-1975"
+      ],
+      "statuteRefs": [],
+      "origin": {
+        "type": "new",
+        "builtFrom": [
+          "03_Law_of_Torts/qa-unit-1.html",
+          "03_Law_of_Torts/unit-1-notes.html"
+        ],
+        "preservedOriginal": true
+      },
+      "legalReview": {
+        "status": "pending",
+        "reviewedOn": null,
+        "notes": "Cases and sections to be confirmed against primary sources."
+      },
+      "lastUpdated": "2026-12-01",
+      "wordCount": 909,
+      "targetWords": "700-900"
+    },
+    {
+      "id": "A-S1-TORTS-U1-04-6",
+      "questionId": "Q-S1-TORTS-U1-04",
+      "marks": 6,
+      "sections": [
+        {
+          "heading": "Meaning",
+          "md": "*Ubi jus ibi remedium* means **\"where there is a right, there is a remedy\"**. If the law gives a person a right, it must also give a means of enforcing it when it is violated."
+        },
+        {
+          "heading": "Key points",
+          "md": "1. It is the foundation of the law of torts: a violated legal right gives a cause of action.\n2. It supports the actionability of *injuria sine damno*.\n3. It applies only to **legal** rights; moral or social rights carry no remedy.\n4. Its converse also holds: where there is no right, there is no remedy (*damnum sine injuria*)."
+        },
+        {
+          "heading": "Authority",
+          "md": "**Ashby v White (1703):** Holt C.J. said that if the plaintiff has a right, he must of necessity have a means to vindicate it. The voter wrongfully denied his vote recovered damages without loss.\n\nIn India the Supreme Court applied the same idea in *Rudal Shah v State of Bihar* (1983), ordering compensation for illegal detention after acquittal."
+        },
+        {
+          "heading": "Illustration",
+          "md": "A's name is wrongfully removed from the voters' list. A has lost no money, but a legal right has been denied, so a remedy lies."
+        },
+        {
+          "heading": "Conclusion",
+          "md": "The maxim ensures that legal rights are real and enforceable, and it allows courts to grant remedies even where no precedent exists, as long as a legal right has been infringed."
+        }
+      ],
+      "caseRefs": [
+        "CASE-ASHBY-1703",
+        "CASE-RUDALSHAH-1983"
+      ],
+      "statuteRefs": [],
+      "origin": {
+        "type": "new",
+        "builtFrom": [
+          "03_Law_of_Torts/qa-unit-1.html",
+          "03_Law_of_Torts/unit-1-notes.html"
+        ],
+        "preservedOriginal": true
+      },
+      "legalReview": {
+        "status": "pending",
+        "reviewedOn": null,
+        "notes": "Cases and sections to be confirmed against primary sources."
+      },
+      "lastUpdated": "2026-12-01",
+      "wordCount": 218,
+      "targetWords": "200-300"
+    },
+    {
+      "id": "A-S1-TORTS-U1-04-10",
+      "questionId": "Q-S1-TORTS-U1-04",
+      "marks": 10,
+      "sections": [
+        {
+          "heading": "Introduction",
+          "md": "The maxim *ubi jus ibi remedium* means \"where there is a right, there is a remedy\". A right without a remedy would be meaningless, so the law ensures that every legal right, when violated, can be enforced through the courts."
+        },
+        {
+          "heading": "Meaning and scope",
+          "md": "- **Jus** means a legal right; **remedium** means the legal means of enforcing it.\n- The maxim applies only to **legal** rights. Moral, religious or social obligations are outside it.\n- It explains why *injuria sine damno* is actionable: once a legal right is infringed, a remedy follows even without loss.\n- It is limited by its converse: where there is no legal right, there is no remedy, as in *damnum sine injuria*."
+        },
+        {
+          "heading": "Development",
+          "md": "1. **Writ system:** early English common law allowed an action only if it fitted an existing writ. Rights without a matching writ had no remedy.\n2. **Action on the case:** courts later allowed actions for new wrongs by analogy, so that remedies were not confined to existing writs.\n3. **Ashby v White (1703):** Holt C.J. stated the principle in its classic form: if a man has a right, he must have a means to vindicate and maintain it, and a remedy if he is injured in its exercise.\n4. **Abolition of the forms of action:** the Judicature Acts (1873–75) ended the writ system, so the existence of a right, not the form of the writ, now decides whether an action lies.\n5. **Indian development:** Indian courts apply the maxim through principles of justice, equity and good conscience. The Supreme Court used it to grant compensation for violation of fundamental rights in *Rudal Shah v State of Bihar* (1983), where a prisoner was detained for over 14 years after acquittal; *Bhim Singh v State of J&K* (1985), where an MLA was illegally detained; and *Nilabati Behera v State of Orissa* (1993), on custodial death. These cases are often described as \"constitutional torts\"."
+        },
+        {
+          "heading": "Illustration",
+          "md": "A municipality wrongfully omits a qualified voter's name from the electoral roll. He suffers no money loss, but his statutory right is denied, so he has a remedy (*Municipal Board of Agra v Asharfi Lal*, 1921)."
+        },
+        {
+          "heading": "Limitations",
+          "md": "- No remedy for damage without legal injury (*Gloucester Grammar School case*).\n- No remedy where the right is purely moral.\n- A remedy may be barred by limitation, statutory immunity or a valid defence."
+        },
+        {
+          "heading": "Conclusion",
+          "md": "The maxim makes legal rights effective and enables the law of torts to grow. Courts treat a proved violation of a legal right as sufficient ground for a remedy, even where no earlier case fits."
+        }
+      ],
+      "caseRefs": [
+        "CASE-ASHBY-1703",
+        "CASE-RUDALSHAH-1983",
+        "CASE-BHIMSINGH-1985",
+        "CASE-NILABATI-1993",
+        "CASE-ASHARFILAL-1921",
+        "CASE-GLOUCESTER-1410"
+      ],
+      "statuteRefs": [],
+      "origin": {
+        "type": "new",
+        "builtFrom": [
+          "03_Law_of_Torts/qa-unit-1.html",
+          "03_Law_of_Torts/unit-1-notes.html"
+        ],
+        "preservedOriginal": true
+      },
+      "legalReview": {
+        "status": "pending",
+        "reviewedOn": null,
+        "notes": "Cases and sections to be confirmed against primary sources."
+      },
+      "lastUpdated": "2026-12-01",
+      "wordCount": 426,
+      "targetWords": "450-600"
+    },
+    {
+      "id": "A-S1-TORTS-U1-04-16",
+      "questionId": "Q-S1-TORTS-U1-04",
+      "marks": 16,
+      "sections": [
+        {
+          "heading": "Introduction",
+          "md": "*Ubi jus ibi remedium*, \"where there is a right, there is a remedy\", is one of the foundational maxims of the common law. It expresses the idea that the law does not confer a right without also providing a means to enforce it. In the law of torts, it explains why the violation of a legal right is actionable and why the categories of tort are not closed."
+        },
+        {
+          "heading": "Meaning",
+          "md": "- **Jus:** a legal right, meaning an interest recognised and protected by law.\n- **Remedium:** the legal means of enforcing the right or obtaining redress for its violation.\n- The maxim therefore says: if a legal right is infringed, the person whose right is infringed has a legal remedy."
+        },
+        {
+          "heading": "Historical development",
+          "md": "**1. The writ system.** In early English law, an action could be started only by an original writ issued from the Chancery. If a wrong did not fit an existing writ, there was no remedy, so rights and remedies did not coincide.\n\n**2. Statute of Westminster II (1285) and action on the case.** Clerks were allowed to frame new writs in \"like case\" (*in consimili casu*). The \"action on the case\" developed, allowing courts to give remedies for new wrongs by analogy. Much of the modern law of negligence and nuisance grew from this.\n\n**3. Ashby v White (1703).** The plaintiff was wrongfully prevented by the returning officer from voting. Holt C.J., whose dissenting view was upheld by the House of Lords, said: \"If the plaintiff has a right, he must of necessity have a means to vindicate and maintain it, and a remedy if he is injured in the exercise or enjoyment of it; and indeed it is a vain thing to imagine a right without a remedy.\" The case is the classic statement of the maxim.\n\n**4. Abolition of forms of action.** The Common Law Procedure Acts and the Judicature Acts (1873–75) removed the procedural forms of action, so the existence of a right, not the form of the writ, now decides whether an action lies."
+        },
+        {
+          "heading": "The maxim in India",
+          "md": "- Indian courts apply English tort principles under justice, equity and good conscience. The maxim is therefore part of Indian law.\n- **Constitutional remedies:** Article 32 is itself a guaranteed right to a remedy for violation of fundamental rights.\n- **Rudal Shah v State of Bihar (1983):** Rudal Shah was kept in jail for over 14 years after acquittal. The Supreme Court ordered the State to pay compensation, holding that Article 21 would be \"denuded of its significant content\" if courts could only order release.\n- **Bhim Singh v State of J&K (1985):** ₹50,000 exemplary compensation for illegal detention of an MLA.\n- **Nilabati Behera v State of Orissa (1993):** compensation for a custodial death; the Court held that sovereign immunity is no defence to a public-law claim for violation of fundamental rights.\nThese cases show the maxim being used to create new remedies, now often called **constitutional torts**."
+        },
+        {
+          "heading": "Limitations of the maxim",
+          "md": "1. **Only legal rights:** moral or social rights have no remedy.\n2. **Damnum sine injuria:** loss without violation of a right is not actionable (*Gloucester Grammar School case*; *Mogul Steamship*).\n3. **Defences and immunities:** a valid defence (such as consent or statutory authority) means the plaintiff has no remedy despite harm.\n4. **Limitation:** a remedy may be lost by delay under the Limitation Act, 1963, although the right itself is not extinguished except in cases under s.27 (loss of title to property).\n5. **Not a source of new rights:** the maxim gives a remedy for an existing right; it does not itself create rights."
+        },
+        {
+          "heading": "Relationship with other principles",
+          "md": "- It underlies *injuria sine damno*: where the right is violated, there is a remedy even without loss.\n- Its converse underlies *damnum sine injuria*: where there is no right, there is no remedy.\n- It supports Winfield's view of tort as a general principle of liability rather than a closed list of torts."
+        },
+        {
+          "heading": "Illustration",
+          "md": "A municipality, without any legal authority, removes the name of a qualified resident from the voters' list. The resident has suffered no money loss but has been deprived of a statutory right. Applying *ubi jus ibi remedium*, the resident can obtain a remedy, as in *Municipal Board of Agra v Asharfi Lal* (1921)."
+        },
+        {
+          "heading": "Conclusion",
+          "md": "*Ubi jus ibi remedium* ensures that legal rights are real and enforceable. From the writ system through *Ashby v White* to the Supreme Court's compensation jurisprudence under Articles 21 and 32, it has been used to widen the reach of the law. Its limits are equally important: it gives a remedy only for violation of a legal right, and not for every loss."
+        }
+      ],
+      "caseRefs": [
+        "CASE-ASHBY-1703",
+        "CASE-RUDALSHAH-1983",
+        "CASE-BHIMSINGH-1985",
+        "CASE-NILABATI-1993",
+        "CASE-GLOUCESTER-1410",
+        "CASE-MOGUL-1892",
+        "CASE-ASHARFILAL-1921"
+      ],
+      "statuteRefs": [
+        "LIMITATION-1963-S27"
+      ],
+      "origin": {
+        "type": "new",
+        "builtFrom": [
+          "03_Law_of_Torts/qa-unit-1.html",
+          "03_Law_of_Torts/unit-1-notes.html"
+        ],
+        "preservedOriginal": true
+      },
+      "legalReview": {
+        "status": "pending",
+        "reviewedOn": null,
+        "notes": "Cases and sections to be confirmed against primary sources."
+      },
+      "lastUpdated": "2026-12-01",
+      "wordCount": 776,
+      "targetWords": "700-900"
+    },
+    {
+      "id": "A-S1-TORTS-U1-05-6",
+      "questionId": "Q-S1-TORTS-U1-05",
+      "marks": 6,
+      "sections": [
+        {
+          "heading": "Rule",
+          "md": "**Intention is not a general requirement of tortious liability.** Liability depends on the kind of tort: some torts need intention, some need only negligence, and some impose liability without fault."
+        },
+        {
+          "heading": "Explanation",
+          "md": "1. **Intentional torts:** assault, battery, false imprisonment and deceit require that the defendant meant the act.\n2. **Negligence:** liability arises from careless conduct without any intention to harm (*Donoghue v Stevenson*, 1932).\n3. **Strict and absolute liability:** liability arises even without intention or negligence (*Rylands v Fletcher*, 1868; *M.C. Mehta v Union of India*, 1987).\n4. **Motive is generally irrelevant:** a lawful act does not become a tort because of a bad motive (*Bradford Corporation v Pickles*, 1895), and a good motive does not excuse a wrongful act."
+        },
+        {
+          "heading": "Exceptions",
+          "md": "Malice or motive matters in malicious prosecution, deceit, conspiracy, and in defeating qualified privilege in defamation. **Malice in law** simply means a wrongful act done intentionally without just cause (*Bromage v Prosser*, 1825); actual ill-will need not be proved."
+        },
+        {
+          "heading": "Illustration",
+          "md": "A drives carefully but his brakes fail because he never had them serviced, and he injures B. A had no intention to harm, yet he is liable in negligence."
+        },
+        {
+          "heading": "Conclusion",
+          "md": "Intention is essential only in certain torts. In general, the law of torts looks at the act and its consequences rather than at the defendant's state of mind."
+        }
+      ],
+      "caseRefs": [
+        "CASE-DONOGHUE-1932",
+        "CASE-RYLANDS-1868",
+        "CASE-MCMEHTA-1987",
+        "CASE-BRADFORD-1895",
+        "CASE-BROMAGE-1825"
+      ],
+      "statuteRefs": [],
+      "origin": {
+        "type": "new",
+        "builtFrom": [
+          "03_Law_of_Torts/qa-unit-1.html",
+          "03_Law_of_Torts/unit-1-notes.html"
+        ],
+        "preservedOriginal": true
+      },
+      "legalReview": {
+        "status": "pending",
+        "reviewedOn": null,
+        "notes": "Cases and sections to be confirmed against primary sources."
+      },
+      "lastUpdated": "2026-12-01",
+      "wordCount": 229,
+      "targetWords": "200-300"
+    },
+    {
+      "id": "A-S1-TORTS-U1-05-10",
+      "questionId": "Q-S1-TORTS-U1-05",
+      "marks": 10,
+      "sections": [
+        {
+          "heading": "Introduction",
+          "md": "Criminal law usually requires a guilty mind (*mens rea*). The law of torts is different: because its aim is compensation rather than punishment, the defendant's state of mind is relevant only in some torts. The mental elements are **intention, motive and malice**."
+        },
+        {
+          "heading": "Intention",
+          "md": "Intention is the purpose or desire to bring about a consequence. It is essential in **intentional torts** such as assault, battery, false imprisonment and deceit. In *Wilkinson v Downton* (1897), a man who falsely told a woman, as a joke, that her husband had been badly injured was liable for her nervous shock, because he wilfully did an act calculated to cause harm. It is **not** essential in negligence, where liability follows from failure to take reasonable care, or in strict and absolute liability (*Rylands v Fletcher*; *M.C. Mehta v Union of India*, 1987).\n**Mistake is generally no defence:** a person who intentionally interferes with another's property is liable even if he honestly believes he is entitled, as in *Consolidated Co v Curtis* (1892), where an auctioneer who sold goods on behalf of a person who had no title was liable in conversion."
+        },
+        {
+          "heading": "Motive",
+          "md": "Motive is the ulterior reason for an act. **As a rule, motive is irrelevant.**\n- A wrongful act is not excused by a good motive.\n- A lawful act is not made wrongful by a bad motive: *Bradford Corporation v Pickles* (1895); *Allen v Flood* (1898).\n- **Exceptions:** malicious prosecution, deceit, conspiracy, injurious falsehood, and defeating qualified privilege or fair comment in defamation. In nuisance, spite can make a use of land unreasonable: in *Christie v Davey* (1893), a neighbour who deliberately made noise to annoy the plaintiff was restrained by injunction."
+        },
+        {
+          "heading": "Malice",
+          "md": "- **Malice in law:** a wrongful act done intentionally without just cause or excuse (*Bromage v Prosser*, 1825). No ill-will is needed.\n- **Malice in fact:** actual ill-will or spite. It is relevant only where the particular tort makes it so, such as malicious prosecution."
+        },
+        {
+          "heading": "Is intention essential?",
+          "md": "No, not generally. Liability in tort depends on the nature of the tort. Intention is necessary for intentional torts, carelessness suffices for negligence, and no fault at all is required for strict or absolute liability. Vicarious liability also makes an employer liable for an employee's tort without any intention of his own."
+        },
+        {
+          "heading": "Illustration",
+          "md": "A, to spite B, builds a wall on his own land that blocks B's view. There is no right to a view, so A's motive does not make the act a tort (compare *Bradford v Pickles*)."
+        },
+        {
+          "heading": "Conclusion",
+          "md": "Mental elements play a limited role in the law of torts. Intention matters in intentional torts, motive and actual malice matter only in a few specified torts, and most liability turns on the act and its consequences."
+        }
+      ],
+      "caseRefs": [
+        "CASE-WILKINSON-1897",
+        "CASE-RYLANDS-1868",
+        "CASE-MCMEHTA-1987",
+        "CASE-CURTIS-1892",
+        "CASE-BRADFORD-1895",
+        "CASE-ALLENFLOOD-1898",
+        "CASE-CHRISTIE-1893",
+        "CASE-BROMAGE-1825"
+      ],
+      "statuteRefs": [],
+      "origin": {
+        "type": "new",
+        "builtFrom": [
+          "03_Law_of_Torts/qa-unit-1.html",
+          "03_Law_of_Torts/unit-1-notes.html"
+        ],
+        "preservedOriginal": true
+      },
+      "legalReview": {
+        "status": "pending",
+        "reviewedOn": null,
+        "notes": "Cases and sections to be confirmed against primary sources."
+      },
+      "lastUpdated": "2026-12-01",
+      "wordCount": 462,
+      "targetWords": "450-600"
+    },
+    {
+      "id": "A-S1-TORTS-U1-05-16",
+      "questionId": "Q-S1-TORTS-U1-05",
+      "marks": 16,
+      "sections": [
+        {
+          "heading": "Introduction",
+          "md": "In criminal law, liability generally depends on *mens rea*, a guilty mind. The law of torts is concerned mainly with compensating the injured person, so it gives the defendant's state of mind a more limited role. The three mental elements usually discussed are **intention, motive and malice**. Their importance differs from tort to tort, and none of them is a universal requirement."
+        },
+        {
+          "heading": "1. Intention",
+          "md": "**Meaning.** Intention is the state of mind in which a person desires a consequence, or foresees it as substantially certain, and acts to bring it about.\n\n**Where it is essential.** In the intentional torts: assault, battery, false imprisonment, trespass, deceit, and inducing breach of contract. In *Wilkinson v Downton* (1897), the defendant, as a practical joke, falsely told the plaintiff that her husband had been seriously injured. She suffered nervous shock and the defendant was held liable because he wilfully did an act calculated to cause harm.\n\n**Where it is not essential.**\n- **Negligence:** liability arises from failure to take reasonable care, without any intention to harm (*Donoghue v Stevenson*, 1932).\n- **Strict liability:** a person who brings a dangerous thing onto land and it escapes is liable without proof of intention or negligence (*Rylands v Fletcher*, 1868).\n- **Absolute liability:** an enterprise carrying on hazardous activity is liable for harm caused, with no exceptions (*M.C. Mehta v Union of India*, 1987, the oleum gas leak case).\n\n**Mistake.** Because only intention to do the act (not to commit a wrong) is needed, an honest mistake is generally no defence. In *Consolidated Co v Curtis & Son* (1892), an auctioneer who sold goods on the instructions of a person without title was held liable in conversion to the true owner."
+        },
+        {
+          "heading": "2. Motive",
+          "md": "**Meaning.** Motive is the ulterior reason or purpose behind an act, the \"why\" as distinct from the \"what\".\n\n**General rule: motive is irrelevant.**\n- A good motive does not excuse a wrongful act.\n- A bad motive does not make a lawful act wrongful.\n\n**Cases.**\n- **Bradford Corporation v Pickles (1895):** Pickles drained underground water on his own land so that it would not reach the Corporation's reservoir, intending to force it to buy his land. The House of Lords held him not liable: he had a legal right to do so, and his motive was irrelevant.\n- **Allen v Flood (1898):** a union official induced an employer to lawfully discharge certain workmen. The House of Lords held that an act lawful in itself does not become unlawful because of a malicious motive.\n- **Town Area Committee v Prabhu Dayal (1975):** demolition of an illegally built structure was not actionable, even if malice was alleged.\n\n**Exceptions.** Motive is relevant in malicious prosecution, malicious civil proceedings, deceit, conspiracy to injure, injurious falsehood, and in defamation, where proof of malice defeats the defences of qualified privilege and fair comment. In nuisance, motive can make an otherwise reasonable use of land unreasonable (*Christie v Davey*, 1893, deliberate noise to annoy a neighbour)."
+        },
+        {
+          "heading": "3. Malice",
+          "md": "**Malice in law.** A wrongful act done intentionally without just cause or excuse. In *Bromage v Prosser* (1825), Bayley J. described it in these terms. No spite or ill-will is required; it is inferred from the intentional wrongful act.\n\n**Malice in fact (express malice).** Actual ill-will, spite or an improper motive. It must be proved and matters only where the specific tort makes it relevant, such as malicious prosecution, where the plaintiff must prove malice together with absence of reasonable and probable cause."
+        },
+        {
+          "heading": "4. Intention, motive and malice compared",
+          "md": "| Basis | Intention | Motive | Malice |\n|---|---|---|---|\n| Meaning | Desire or foresight of a consequence | Ultimate reason for the act | Malice in law: intentional wrong without excuse. Malice in fact: ill-will |\n| General relevance | Essential in intentional torts only | Generally irrelevant | Malice in law usually inferred; malice in fact only in specified torts |\n| Key case | *Wilkinson v Downton* | *Bradford v Pickles* | *Bromage v Prosser* |"
+        },
+        {
+          "heading": "5. Is intention essential in tort?",
+          "md": "**No, not as a general rule.** The answer depends on the tort:\n1. **Intention required:** assault, battery, false imprisonment, deceit.\n2. **Negligence sufficient:** most accident cases.\n3. **No fault required:** strict liability (*Rylands v Fletcher*) and absolute liability (*M.C. Mehta*), and statutory no-fault compensation such as s.164 of the Motor Vehicles Act, 1988.\n4. **Vicarious liability:** an employer is liable for an employee's tort in the course of employment without any personal intention or fault.\nThe focus is on the act, its consequences and the plaintiff's right, which reflects the compensatory aim of the law."
+        },
+        {
+          "heading": "Illustration",
+          "md": "A, to spite his neighbour B, builds a high wall on his own land that blocks B's view. A has no legal duty to preserve B's view, so his bad motive does not make the act tortious. But if A, out of the same spite, deliberately makes loud noise at night to disturb B, the motive can turn a use of land into an actionable nuisance (*Christie v Davey*)."
+        },
+        {
+          "heading": "Conclusion",
+          "md": "Mental elements have a limited and tort-specific role. Intention is essential only in intentional torts; motive is generally irrelevant (*Bradford v Pickles*; *Allen v Flood*) except in a few torts such as malicious prosecution, conspiracy and defamation; and malice in law is inferred from an intentional wrongful act, while malice in fact matters only where the tort requires it. The law of torts therefore looks mainly at the infringement of the plaintiff's right rather than at the wrongdoer's mind."
+        }
+      ],
+      "caseRefs": [
+        "CASE-WILKINSON-1897",
+        "CASE-DONOGHUE-1932",
+        "CASE-RYLANDS-1868",
+        "CASE-MCMEHTA-1987",
+        "CASE-CURTIS-1892",
+        "CASE-BRADFORD-1895",
+        "CASE-ALLENFLOOD-1898",
+        "CASE-PRABHUDAYAL-1975",
+        "CASE-CHRISTIE-1893",
+        "CASE-BROMAGE-1825"
+      ],
+      "statuteRefs": [
+        "MVA-1988-S164"
+      ],
+      "origin": {
+        "type": "new",
+        "builtFrom": [
+          "03_Law_of_Torts/qa-unit-1.html",
+          "03_Law_of_Torts/unit-1-notes.html"
+        ],
+        "preservedOriginal": true
+      },
+      "legalReview": {
+        "status": "pending",
+        "reviewedOn": null,
+        "notes": "Cases and sections to be confirmed against primary sources."
+      },
+      "lastUpdated": "2026-12-01",
+      "wordCount": 912,
+      "targetWords": "700-900"
+    }
+  ]
+}
