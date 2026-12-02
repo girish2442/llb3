@@ -53,6 +53,15 @@ Warnings kept visible on every Family Law page: syllabus applicability NOT VERIF
 3. **Unit I files not in the repo:** the repo has no standalone Unit I files (`S1-FAMILY-U1-Complete.html`, Unit I revision notes .md). The Unit I pages are built from `S1-FAMILY.json`, which holds all Unit I questions, answers, notes, cases, statutes, checklist and practice papers.
 4. **Outside this task, not changed:** the gap report still says "Admission batch context: 2024–25" (the student batch is 2026–27); the English anchors in item "Links" above.
 
+## Getting this staging folder into GitHub
+
+If this folder is not yet on a branch in the repository, put it there for review without touching the live site in one of these ways:
+
+- **Patch:** on a new branch, run `git am family-law-1-integration.patch` from the repository root (it adds only `KSLU_Study_System/website_integration/`), push, and open a pull request; or
+- **Web upload:** on GitHub, create a branch, open `KSLU_Study_System/`, **Add file → Upload files**, and drag in the whole `website_integration` folder.
+
+Neither changes `KSLU_Semester_1/`, so Render does not redeploy anything visible.
+
 ## Deployment (after review)
 
 The repository has no `render.yaml`; the site README says Render's publish directory is `KSLU_Semester_1`. Check that in Render (Static Site → Settings → Publish Directory) before deploying.
