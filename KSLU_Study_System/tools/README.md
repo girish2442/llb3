@@ -10,6 +10,7 @@ A converted page carries `<meta name="kslu-page" content="unit-complete" data-un
 | `validate_unit_page.py <KSLU_Semester_1> <page> [--questions N --answers N --six N --ten N --sixteen N --problems N --daggers N]` | Checks the page before publishing. It confirms ids are unique, links and anchors resolve, there are no external files, and mark tabs match answers. It also checks the expected counts and that the search index has every question and section. |
 | `browser_check_unit2.js <repo root> <screenshot dir>` | Playwright checks for Family Law I Unit II: phone and desktop layout, tabs, filters, checklist, redirects and search. |
 | `browser_check_contract_units.js <repo root> <screenshot dir>` | Playwright checks for the five Contract I unit pages (`02_Contract_I/unit-1.html` … `unit-5.html`): no horizontal scroll at phone and desktop width, every 6/10/16-mark and IRAC tab, mark filters, checklist, in-page anchors, a link opening a 16-mark answer, and portal search. |
+| `browser_check_torts_units.js <repo root> <screenshot dir>` | Playwright checks for the five Law of Torts unit pages (`03_Law_of_Torts/unit-1.html` … `unit-5.html`): no horizontal scroll on Android, iPhone and desktop sizes, question/answer counts, every mark tab, mark filters, checklist, in-page anchors, unit links, a link opening an answer, print layout (Unit V PDF), subject-page links, the portal card and portal search. |
 
 After editing a unit page, run `refresh_search_index.py`, then `validate_unit_page.py`, before committing.
 
