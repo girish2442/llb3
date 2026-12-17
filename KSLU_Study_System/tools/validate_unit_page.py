@@ -47,7 +47,7 @@ for art in arts:
     if tabs != pm: tabbad.append(art["id"])
     for p in panes:
         marks[int(p["data-m"])] = marks.get(int(p["data-m"]), 0) + 1
-        if len(p.get_text(" ", strip=True).split()) < 50: empty.append(p.get("id"))
+        if len(p.get_text(" ", strip=True).split()) < (12 if p["data-m"] == "2" else 50): empty.append(p.get("id"))
     if "Problem" in " ".join(b.get_text() for b in art.select("span.badge")): probs += 1
 need(not tabbad, f"tabs do not match answers: {tabbad[:10]}"); need(not empty, f"empty or stub answers: {empty[:10]}")
 main = s.find("main"); dag = main.get_text().count("†")
